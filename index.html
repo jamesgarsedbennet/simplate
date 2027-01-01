@@ -7,15 +7,21 @@
   <meta name="description" content="Generate printable blank cockpit panels as STL files. No login. Runs in your browser." />
   <link rel="icon" href="logo.png" />
   <link rel="stylesheet" href="styles.css?v=18" />
+  <style>
+    .simjim-home { display: grid; justify-items: center; gap: 10px; color: var(--sky-2); font-size: 14px; font-weight: 600; text-decoration: none; }
+    .simjim-home:hover, .simjim-home:focus-visible { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+    .simjim-home:focus-visible { outline: 2px solid var(--sky-2); outline-offset: 5px; }
+  </style>
 </head>
 <body>
   <div class="page-bg"></div>
   <div class="skyline"></div>
   <div class="app">
     <header>
-      <div class="logo-wrap">
-        <img src="logo.png" alt="Sim Jim logo" />
-      </div>
+      <a class="simjim-home" href="https://simjim.uk/">
+        <span class="logo-wrap"><img src="logo.png" alt="" /></span>
+        <span>SimJim home</span>
+      </a>
       <div class="brand">
         <h1>Sim<span>Plate</span></h1>
         <p>Blank home-cockpit panels, ready to print. Type the size, download an STL.</p>
